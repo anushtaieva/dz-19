@@ -1,0 +1,151 @@
+// переменные
+$border-color: black
+$main-size: 10px
+$eye-color: black
+$pupil-main: lightskyblue
+$pupil-light: lightblue
+$head-bg: white
+
+// голова
+.head
+  width: 450px
+  height: 350px
+  border-radius: 50%
+  border: $main-size solid $border-color
+  background-color: $head-bg
+  position: relative
+  margin-top: 20%
+  margin-left: 10%
+
+  // шапка
+  .cap img
+    display: block
+    margin: auto
+    position: absolute
+    top: -50%
+    left: -10%
+
+  // сердце
+  .heart
+    position: absolute
+    left: 70%
+    top: 20%
+
+  // ухо
+  .ear
+    width: 100px
+    height: 100px
+    border-radius: 80% 30%
+    border: $main-size solid $border-color
+    background-color: $border-color
+    position: absolute
+    top: -5%
+    left: 73%
+    z-index: -100
+
+  // глаза
+  .leye, .reye
+    width: 115px
+    height: 100px
+    border: $main-size solid $eye-color
+    background-color: $eye-color
+    position: absolute
+    top: 35%
+
+    .pupil1
+      width: 60px
+      height: 60px
+      border-radius: 100%
+      background-color: $pupil-main
+      position: absolute
+      top: 5%
+
+    .pupil2
+      width: 20px
+      height: 20px
+      border-radius: 100%
+      background-color: $pupil-light
+      position: absolute
+      top: 10%
+
+  .leye
+    left: 10%
+
+    .lpupil1
+      left: 45%
+
+    .lpupil2
+      left: 25%
+
+  .reye
+    left: 60%
+
+    .rpupil1
+      right: 45%
+
+    .rpupil2
+      right: 25%
+
+  // нос
+  .nose img
+    display: block
+    margin: auto
+    position: absolute
+    top: 65%
+    left: 43%
+
+  // под носом
+  .pip
+    width: 50px
+    height: 25px
+    border-radius: 50%
+    background-color: $border-color
+    position: absolute
+    top: 60%
+    left: 44%
+
+  // тело
+  .body
+    width: 350px
+    height: 200px
+    border-radius: 50% / 60%
+    border: $main-size solid $border-color
+    background-color: $head-bg
+    position: absolute
+    top: 90%
+    left: 7%
+    z-index: -10
+
+  // лапы
+  .larm, .rarm
+    width: 80px
+    height: 70px
+    border-radius: 50%
+    border: $main-size solid $border-color
+    background-color: $border-color
+    position: absolute
+    top: 85%
+    z-index: 1
+
+  .larm
+    left: 20%
+
+  .rarm
+    right: 20%
+
+  // ноги
+  .lleg, .rleg
+    width: 130px
+    height: 100px
+    border: $main-size solid $border-color
+    background-color: $border-color
+    position: absolute
+    top: 125%
+    z-index: 1
+
+  .lleg
+    border-radius: 60% 99%
+
+  .rleg
+    border-radius: 99% 60%
+    right: 5%
